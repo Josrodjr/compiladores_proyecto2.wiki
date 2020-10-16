@@ -3,7 +3,7 @@
 Bueno ya que se supone funciona la mayoría del proyecto y soy una persona bastante despistada, como se puede notar con los intervalos en que publico este blog, es momento de generar los archivos de pruebas de el proyecto 2. 
 
 Sabemos que fibonacci funciona de la siguiente manera:
-     Fn = Fn-1 + Fn-2
+    Fn = Fn-1 + Fn-2
 
 Empezaria por instanciar los numeros iniciales de fibonacci
     int a;
